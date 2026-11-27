@@ -1,0 +1,43 @@
+1
+00:00:00,030 --> 00:00:02,503
+Tulang punggung gedung ini bukan kolom, tapi lubang lift.
+
+2
+00:00:02,643 --> 00:00:06,237
+Angin mendorong gedung dari samping, sementara kolom cuma kuat menahan beban ke bawah.
+
+3
+00:00:06,377 --> 00:00:10,858
+Maka dibangun tabung beton dari fondasi sampai atap, berisi lift dan tangga: dinding inti.
+
+4
+00:00:10,998 --> 00:00:14,060
+Tapi pintu lift membolongi dinding, dan lubang itu titik lemahnya.
+
+5
+00:00:14,200 --> 00:00:17,647
+Karena itu, di atas setiap pintu dipasang balok pendek bertulangan menyilang.
+
+6
+00:00:17,787 --> 00:00:21,879
+Saat gempa, balok itu retak duluan dan menyerap energi, supaya dindingnya selamat.
+
+7
+00:00:22,020 --> 00:00:25,636
+Tapi angin mendorong lantai, jadi pelat lantai menyalurkannya ke dinding inti.
+
+8
+00:00:25,776 --> 00:00:28,837
+Kalau inti letaknya miring dari pusat, seluruh lantai ikut terpuntir.
+
+9
+00:00:28,977 --> 00:00:30,814
+Maka inti dibuat simetris di tengah denah.
+
+10
+00:00:30,954 --> 00:00:33,785
+Dan inti dicor lebih dulu, dengan cetakan yang naik sendiri.
+
+11
+00:00:33,925 --> 00:00:37,435
+Ternyata begini, gedung setinggi itu berdiri tegak karena tabung di tengahnya.

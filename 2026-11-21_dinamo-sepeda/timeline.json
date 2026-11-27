@@ -1,0 +1,128 @@
+{
+ "shots": [
+  {
+   "id": "SHOT_001",
+   "audio": "audio/SHOT_001.wav",
+   "start": 0.0,
+   "end": 3.031,
+   "duration": 3.031,
+   "speech_start": 0.03,
+   "speech_dur": 2.861,
+   "start_frame": 0,
+   "end_frame": 91
+  },
+  {
+   "id": "SHOT_002",
+   "audio": "audio/SHOT_002.wav",
+   "start": 3.031,
+   "end": 7.645,
+   "duration": 4.614,
+   "speech_start": 3.031,
+   "speech_dur": 4.474,
+   "start_frame": 91,
+   "end_frame": 229
+  },
+  {
+   "id": "SHOT_003",
+   "audio": "audio/SHOT_003.wav",
+   "start": 7.645,
+   "end": 11.665,
+   "duration": 4.02,
+   "speech_start": 7.645,
+   "speech_dur": 3.88,
+   "start_frame": 229,
+   "end_frame": 350
+  },
+  {
+   "id": "SHOT_004",
+   "audio": "audio/SHOT_004.wav",
+   "start": 11.665,
+   "end": 16.717,
+   "duration": 5.052,
+   "speech_start": 11.665,
+   "speech_dur": 4.912,
+   "start_frame": 350,
+   "end_frame": 502
+  },
+  {
+   "id": "SHOT_005",
+   "audio": "audio/SHOT_005.wav",
+   "start": 16.717,
+   "end": 20.17,
+   "duration": 3.453,
+   "speech_start": 16.717,
+   "speech_dur": 3.313,
+   "start_frame": 502,
+   "end_frame": 605
+  },
+  {
+   "id": "SHOT_006",
+   "audio": "audio/SHOT_006.wav",
+   "start": 20.17,
+   "end": 24.236,
+   "duration": 4.065,
+   "speech_start": 20.17,
+   "speech_dur": 3.925,
+   "start_frame": 605,
+   "end_frame": 727
+  },
+  {
+   "id": "SHOT_007",
+   "audio": "audio/SHOT_007.wav",
+   "start": 24.236,
+   "end": 29.115,
+   "duration": 4.879,
+   "speech_start": 24.236,
+   "speech_dur": 4.739,
+   "start_frame": 727,
+   "end_frame": 873
+  },
+  {
+   "id": "SHOT_008",
+   "audio": "audio/SHOT_008.wav",
+   "start": 29.115,
+   "end": 32.964,
+   "duration": 3.849,
+   "speech_start": 29.115,
+   "speech_dur": 3.709,
+   "start_frame": 873,
+   "end_frame": 989
+  },
+  {
+   "id": "SHOT_009",
+   "audio": "audio/SHOT_009.wav",
+   "start": 32.964,
+   "end": 37.627,
+   "duration": 4.663,
+   "speech_start": 32.964,
+   "speech_dur": 4.523,
+   "start_frame": 989,
+   "end_frame": 1129
+  },
+  {
+   "id": "SHOT_010",
+   "audio": "audio/SHOT_010.wav",
+   "start": 37.627,
+   "end": 40.929,
+   "duration": 3.302,
+   "speech_start": 37.627,
+   "speech_dur": 3.162,
+   "start_frame": 1129,
+   "end_frame": 1228
+  },
+  {
+   "id": "SHOT_011",
+   "audio": "audio/SHOT_011.wav",
+   "start": 40.929,
+   "end": 48.407,
+   "duration": 7.478,
+   "speech_start": 40.929,
+   "speech_dur": 6.878,
+   "start_frame": 1228,
+   "end_frame": 1452
+  }
+ ],
+ "total_duration": 48.407,
+ "total_frames": 1452,
+ "fps": 30
+}

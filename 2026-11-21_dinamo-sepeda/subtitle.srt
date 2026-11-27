@@ -1,0 +1,43 @@
+1
+00:00:00,030 --> 00:00:02,891
+Lampu sepeda ini menyala tanpa satu baterai pun.
+
+2
+00:00:03,031 --> 00:00:07,505
+Masalahnya, lampu butuh listrik, sepeda cuma punya putaran roda.
+
+3
+00:00:07,645 --> 00:00:11,525
+Kuncinya, magnet yang bergerak di dekat kumparan kawat memunculkan listrik.
+
+4
+00:00:11,665 --> 00:00:16,577
+Maka di dalam dinamo, magnet berputar di tengah kumparan tembaga.
+
+5
+00:00:16,717 --> 00:00:20,030
+Tapi roda sepeda berputar terlalu pelan untuk memutar magnet itu.
+
+6
+00:00:20,170 --> 00:00:24,095
+Solusinya, roda kecil di ujung dinamo ditempelkan ke dinding ban.
+
+7
+00:00:24,236 --> 00:00:28,975
+Karena jauh lebih kecil, roda itu berputar puluhan kali lebih cepat dari ban.
+
+8
+00:00:29,115 --> 00:00:32,824
+Permukaannya bergerigi, supaya menggigit ban dan tidak selip.
+
+9
+00:00:32,964 --> 00:00:37,487
+Siang hari, dinamo cukup diayunkan menjauh, agar kayuhan ringan.
+
+10
+00:00:37,627 --> 00:00:40,789
+Makin cepat kamu mengayuh, makin terang lampunya.
+
+11
+00:00:40,929 --> 00:00:47,807
+Ternyata begini, saat sepeda berhenti, lampunya padam, karena listriknya lahir dari roda, bukan baterai.

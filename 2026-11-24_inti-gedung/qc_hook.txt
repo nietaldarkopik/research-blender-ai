@@ -1,0 +1,6 @@
+QC HOOK 2026-11-24T02:49:48Z — 2026-11-24_inti-gedung/video.mp4
+durasi: 38.034000 dtk (maks 50)
+suara pertama: 0 dtk (maks 0,15)
+gerak rata-rata 0-2 dtk: 0.0282 (min 0,010)
+Periksa juga qc_hook.jpg secara visual: frame 0 = objek utama dramatis + teks hook besar.
+HASIL: LULUS (otomatis)

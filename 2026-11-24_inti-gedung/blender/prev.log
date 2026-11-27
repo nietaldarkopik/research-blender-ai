@@ -1,0 +1,22 @@
+00:00.047  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.2\5.2\datafiles\colormanagement\config.ocio
+00:03.484  blend            | Read blend: "C:\Videos\FaktaUnik\2026-11-24_inti-gedung\blender\project.blend"
+00:27.031  render           | Saved: 'C:\Videos\FaktaUnik\2026-11-24_inti-gedung\blender\prev\f0000.png'
+00:30.594  render           | Saved: 'C:\Videos\FaktaUnik\2026-11-24_inti-gedung\blender\prev\f0055.png'
+00:32.859  render           | Saved: 'C:\Videos\FaktaUnik\2026-11-24_inti-gedung\blender\prev\f0157.png'
+00:36.187  render           | Saved: 'C:\Videos\FaktaUnik\2026-11-24_inti-gedung\blender\prev\f0288.png'
+00:38.000  render           | Saved: 'C:\Videos\FaktaUnik\2026-11-24_inti-gedung\blender\prev\f0397.png'
+00:40.844  render           | Saved: 'C:\Videos\FaktaUnik\2026-11-24_inti-gedung\blender\prev\f0501.png'
+00:43.875  render           | Saved: 'C:\Videos\FaktaUnik\2026-11-24_inti-gedung\blender\prev\f0622.png'
+00:48.015  render           | Saved: 'C:\Videos\FaktaUnik\2026-11-24_inti-gedung\blender\prev\f0739.png'
+00:50.172  render           | Saved: 'C:\Videos\FaktaUnik\2026-11-24_inti-gedung\blender\prev\f0840.png'
+00:52.672  render           | Saved: 'C:\Videos\FaktaUnik\2026-11-24_inti-gedung\blender\prev\f0911.png'
+00:55.594  render           | Saved: 'C:\Videos\FaktaUnik\2026-11-24_inti-gedung\blender\prev\f0991.png'
+00:58.781  render           | Saved: 'C:\Videos\FaktaUnik\2026-11-24_inti-gedung\blender\prev\f1104.png'
+Reloading external rigs...
+Reloading external metarigs...
+BlenderMCP addon registered
+PREV DONE
+BlenderMCP addon unregistered
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

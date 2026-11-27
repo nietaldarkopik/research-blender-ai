@@ -1,0 +1,81 @@
+{
+  "shots": [
+    {
+      "id": "SHOT_001",
+      "scene": "HOOK",
+      "text": "Lubang di cakram rem motormu ternyata bukan hiasan.",
+      "voice_id": "clipwize-server-default (id)",
+      "audio_file": "audio/SHOT_001.wav"
+    },
+    {
+      "id": "SHOT_002",
+      "scene": "BODY",
+      "text": "Masalah pertama, roda yang berputar kencang harus dihentikan.",
+      "voice_id": "clipwize-server-default (id)",
+      "audio_file": "audio/SHOT_002.wav"
+    },
+    {
+      "id": "SHOT_003",
+      "scene": "BODY",
+      "text": "Maka dipasang piringan baja di roda, yang dijepit dua kampas rem.",
+      "voice_id": "clipwize-server-default (id)",
+      "audio_file": "audio/SHOT_003.wav"
+    },
+    {
+      "id": "SHOT_004",
+      "scene": "BODY",
+      "text": "Tapi tenaga jarimu terlalu kecil untuk menjepit sekuat itu.",
+      "voice_id": "clipwize-server-default (id)",
+      "audio_file": "audio/SHOT_004.wav"
+    },
+    {
+      "id": "SHOT_005",
+      "scene": "BODY",
+      "text": "Solusinya minyak rem, yang meneruskan tekanan dari piston kecil di tuas ke piston besar di kaliper.",
+      "voice_id": "clipwize-server-default (id)",
+      "audio_file": "audio/SHOT_005.wav"
+    },
+    {
+      "id": "SHOT_006",
+      "scene": "BODY",
+      "text": "Karena pistonnya lebih besar, gaya jepitnya ikut berlipat.",
+      "voice_id": "clipwize-server-default (id)",
+      "audio_file": "audio/SHOT_006.wav"
+    },
+    {
+      "id": "SHOT_007",
+      "scene": "BODY",
+      "text": "Masalah baru, gesekan mengubah laju motor menjadi panas.",
+      "voice_id": "clipwize-server-default (id)",
+      "audio_file": "audio/SHOT_007.wav"
+    },
+    {
+      "id": "SHOT_008",
+      "scene": "BODY",
+      "text": "Kampas yang kepanasan melepaskan gas, yang terjebak bersama air di permukaan cakram.",
+      "voice_id": "clipwize-server-default (id)",
+      "audio_file": "audio/SHOT_008.wav"
+    },
+    {
+      "id": "SHOT_009",
+      "scene": "BODY",
+      "text": "Lapisan tipis itu membuat kampas sedikit melayang, dan cengkeramannya melemah.",
+      "voice_id": "clipwize-server-default (id)",
+      "audio_file": "audio/SHOT_009.wav"
+    },
+    {
+      "id": "SHOT_010",
+      "scene": "PAYOFF",
+      "text": "Ternyata begini, lubang-lubang itu adalah jalan keluar untuk gas, air, dan kotoran.",
+      "voice_id": "clipwize-server-default (id)",
+      "audio_file": "audio/SHOT_010.wav"
+    },
+    {
+      "id": "SHOT_011",
+      "scene": "PAYOFF",
+      "text": "Bonusnya cakram jadi lebih ringan, jadi setiap lubang itu menjaga remmu tetap menggigit.",
+      "voice_id": "clipwize-server-default (id)",
+      "audio_file": "audio/SHOT_011.wav"
+    }
+  ]
+}

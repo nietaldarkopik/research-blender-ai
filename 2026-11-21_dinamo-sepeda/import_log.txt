@@ -1,0 +1,1 @@
+{"clip_id": 2291, "status": "completed", "aspect_ratio": "9:16", "duration": 48.407}

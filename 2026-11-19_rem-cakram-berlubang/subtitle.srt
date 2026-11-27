@@ -1,0 +1,43 @@
+1
+00:00:00,030 --> 00:00:02,908
+Lubang di cakram rem motormu ternyata bukan hiasan.
+
+2
+00:00:03,048 --> 00:00:07,035
+Masalah pertama, roda yang berputar kencang harus dihentikan.
+
+3
+00:00:07,175 --> 00:00:11,858
+Maka dipasang piringan baja di roda, yang dijepit dua kampas rem.
+
+4
+00:00:11,998 --> 00:00:14,492
+Tapi tenaga jarimu terlalu kecil untuk menjepit sekuat itu.
+
+5
+00:00:14,631 --> 00:00:18,984
+Solusinya minyak rem, yang meneruskan tekanan dari piston kecil di tuas ke piston besar di kaliper.
+
+6
+00:00:19,124 --> 00:00:21,871
+Karena pistonnya lebih besar, gaya jepitnya ikut berlipat.
+
+7
+00:00:22,011 --> 00:00:25,015
+Masalah baru, gesekan mengubah laju motor menjadi panas.
+
+8
+00:00:25,155 --> 00:00:29,131
+Kampas yang kepanasan melepaskan gas, yang terjebak bersama air di permukaan cakram.
+
+9
+00:00:29,271 --> 00:00:32,819
+Lapisan tipis itu membuat kampas sedikit melayang, dan cengkeramannya melemah.
+
+10
+00:00:32,959 --> 00:00:37,628
+Ternyata begini, lubang-lubang itu adalah jalan keluar untuk gas, air, dan kotoran.
+
+11
+00:00:37,767 --> 00:00:41,705
+Bonusnya cakram jadi lebih ringan, jadi setiap lubang itu menjaga remmu tetap menggigit.

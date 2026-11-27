@@ -1,0 +1,81 @@
+{
+  "shots": [
+    {
+      "id": "SHOT_001",
+      "scene": "HOOK",
+      "text": "Tulang punggung gedung ini bukan kolom, tapi lubang lift.",
+      "voice_id": "clipwize-server-default (id)",
+      "audio_file": "audio/SHOT_001.wav"
+    },
+    {
+      "id": "SHOT_002",
+      "scene": "BODY",
+      "text": "Angin mendorong gedung dari samping, sementara kolom cuma kuat menahan beban ke bawah.",
+      "voice_id": "clipwize-server-default (id)",
+      "audio_file": "audio/SHOT_002.wav"
+    },
+    {
+      "id": "SHOT_003",
+      "scene": "BODY",
+      "text": "Maka dibangun tabung beton dari fondasi sampai atap, berisi lift dan tangga: dinding inti.",
+      "voice_id": "clipwize-server-default (id)",
+      "audio_file": "audio/SHOT_003.wav"
+    },
+    {
+      "id": "SHOT_004",
+      "scene": "BODY",
+      "text": "Tapi pintu lift membolongi dinding, dan lubang itu titik lemahnya.",
+      "voice_id": "clipwize-server-default (id)",
+      "audio_file": "audio/SHOT_004.wav"
+    },
+    {
+      "id": "SHOT_005",
+      "scene": "BODY",
+      "text": "Karena itu, di atas setiap pintu dipasang balok pendek bertulangan menyilang.",
+      "voice_id": "clipwize-server-default (id)",
+      "audio_file": "audio/SHOT_005.wav"
+    },
+    {
+      "id": "SHOT_006",
+      "scene": "BODY",
+      "text": "Saat gempa, balok itu retak duluan dan menyerap energi, supaya dindingnya selamat.",
+      "voice_id": "clipwize-server-default (id)",
+      "audio_file": "audio/SHOT_006.wav"
+    },
+    {
+      "id": "SHOT_007",
+      "scene": "BODY",
+      "text": "Tapi angin mendorong lantai, jadi pelat lantai menyalurkannya ke dinding inti.",
+      "voice_id": "clipwize-server-default (id)",
+      "audio_file": "audio/SHOT_007.wav"
+    },
+    {
+      "id": "SHOT_008",
+      "scene": "BODY",
+      "text": "Kalau inti letaknya miring dari pusat, seluruh lantai ikut terpuntir.",
+      "voice_id": "clipwize-server-default (id)",
+      "audio_file": "audio/SHOT_008.wav"
+    },
+    {
+      "id": "SHOT_009",
+      "scene": "BODY",
+      "text": "Maka inti dibuat simetris di tengah denah.",
+      "voice_id": "clipwize-server-default (id)",
+      "audio_file": "audio/SHOT_009.wav"
+    },
+    {
+      "id": "SHOT_010",
+      "scene": "BODY",
+      "text": "Dan inti dicor lebih dulu, dengan cetakan yang naik sendiri.",
+      "voice_id": "clipwize-server-default (id)",
+      "audio_file": "audio/SHOT_010.wav"
+    },
+    {
+      "id": "SHOT_011",
+      "scene": "PAYOFF",
+      "text": "Ternyata begini, gedung setinggi itu berdiri tegak karena tabung di tengahnya.",
+      "voice_id": "clipwize-server-default (id)",
+      "audio_file": "audio/SHOT_011.wav"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+00:00.031  color_management | Using OCIO=C:\Program Files\Blender Foundation\Blender 5.2\5.2\datafiles\colormanagement\config.ocio
+C:\Videos\FaktaUnik\2026-11-24_inti-gedung\blender\build_shots.py:22: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  W=bpy.data.worlds.new('world'); sc.world=W; W.use_nodes=True
+Reloading external rigs...
+Reloading external metarigs...
+BlenderMCP addon registered
+BlenderMCP addon unregistered
+Info: Saved as "project.blend"
+BUILD OK
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

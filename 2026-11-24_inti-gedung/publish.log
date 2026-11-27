@@ -1,0 +1,114 @@
+09:50:10 CMD import C:\Videos\FaktaUnik\2026-11-24_inti-gedung\video.mp4 --meta -> rc=0
+09:50:10 OUT {"clip_id": 2335, "status": "completed", "aspect_ratio": "9:16", "duration": 38.034}
+09:50:10 CLIP_ID=2335
+09:50:11 CMD clip-lang 2335 --meta -> rc=2
+09:50:11 OUT 
+09:50:11 ERR usage: clipwize.py [-h] [--base BASE]
+                   {ping,login,logout,me,accounts,tts,import,publish,post,posts,analytics,trending,channels,ideas,brief,sign,raw} ...
+clipwize.py: error: argument cmd: invalid choice: 'clip-lang' (choose from ping, login, logout, me, accounts, tts, import, publish, post, posts, analytics, trending, channels, ideas, brief, sign, raw)
+09:50:15 CMD raw POST /clips/2335/generate-cover -> rc=0
+09:50:15 OUT w_y": 7,
+     "block_style": "lines",
+     "background": "#FDE047",
+     "background_opacity": 1,
+     "position": "center",
+     "align": "center",
+     "uppercase": true,
+     "wrap_chars": 12
+    },
+    "subline": {
+     "enabled": false,
+     "text": "",
+     "color": "#FFFFFF",
+     "background": "#E11D48",
+     "background_opacity": 1,
+     "font_scale": 0.038
+    },
+    "badge": {
+     "enabled": true,
+     "text": "LOL",
+     "color": "#FDE047",
+     "text_color": "#1B0033"
+    }
+   },
+   "status": "published",
+   "is_system": true,
+   "created_at": "2026-09-05T13:16:09.000000Z",
+   "updated_at": "2026-09-05T18:38:27.000000Z"
+  },
+  "cover_text": "TULANG PUNGGUNG GEDUNG",
+  "cover_kicker": "CARA KERJA INTI GEDUNG",
+  "cover_subline": "dinding inti, balok penghubung, lantai",
+  "cover_url": "http://localhost:8000/api/media/covers/2335/13.jpg?expires=1795575600&signature=1810315a45cd900c77f88bb50ad2a2ffe89c5dbcd12e94976daf1d844c5951fe",
+  "cover_title_options": null,
+  "cover_subtitle_options": null,
+  "output_size_bytes": 20198016,
+  "rendered_at": "2026-11-24T02:50:10.000000Z",
+  "created_at": "2026-11-24T02:50:10.000000Z",
+  "updated_at": "2026-11-24T02:50:14.000000Z"
+ }
+}
+09:50:15 COVER OK — siap publish, menunggu perintah terpisah
+09:52:36 import sudah ada clip=2335
+09:52:36 CLIP_ID=2335
+09:52:39 CMD raw PATCH /clips/2335 -> rc=0
+09:52:39 OUT 
+  "start_time": 0,
+  "end_time": 38.03,
+  "duration": 38.03,
+  "speed": 1,
+  "volume": 1,
+  "aspect_ratio": "9:16",
+  "segments": null,
+  "additional_video_clips": null,
+  "crop_config": null,
+  "scenes": null,
+  "subtitle_language": "en",
+  "subtitles_enabled": true,
+  "subtitle_config": null,
+  "custom_subtitle_format": null,
+  "caption_cues": null,
+  "layer_overrides": null,
+  "reaction_layout": null,
+  "reaction_script": null,
+  "reaction_tone": null,
+  "intro_enabled": false,
+  "outro_enabled": false,
+  "intro_voice": null,
+  "reference_url": null,
+  "status": "completed",
+  "is_published": false,
+  "progress": 100,
+  "failure_reason": null,
+  "url": "http://localhost:8000/api/media/clips/2335/imported.mp4?expires=1795575600&signature=74f32e4f22516692e406c2063e70efca72535c83850ec5daa827bc131d556447",
+  "thumbnail_url": "http://localhost:8000/api/media/covers/2335/13.jpg?expires=1795575600&signature=1810315a45cd900c77f88bb50ad2a2ffe89c5dbcd12e94976daf1d844c5951fe",
+  "cover_template_id": 13,
+  "cover_text": "TULANG PUNGGUNG GEDUNG",
+  "cover_kicker": "CARA KERJA INTI GEDUNG",
+  "cover_subline": "dinding inti, balok penghubung, lantai",
+  "cover_url": "http://localhost:8000/api/media/covers/2335/13.jpg?expires=1795575600&signature=1810315a45cd900c77f88bb50ad2a2ffe89c5dbcd12e94976daf1d844c5951fe",
+  "output_size_bytes": 20198016,
+  "rendered_at": "2026-11-24T02:50:10.000000Z",
+  "created_at": "2026-11-24T02:50:10.000000Z",
+  "updated_at": "2026-11-24T02:50:14.000000Z"
+ }
+}
+09:54:24 CMD publish 2335 --account -> rc=0
+09:54:24 OUT Akun: Ternyata Begini 666 | post dibuat: [4940]
+[
+ {
+  "id": 4940,
+  "status": "published",
+  "platform": "youtube",
+  "post_url": "https://www.youtube.com/shorts/c6tk-0VR8hI",
+  "error_message": null,
+  "published_at": "2026-11-24T02:54:12.000000Z",
+  "video_id": "c6tk-0VR8hI"
+ }
+]
+09:54:27 CMD posts --account 10 -> rc=0
+09:54:27 OUT eated_at": "2026-11-09T03:42:55.000000Z"}
+{"id": 4862, "status": "published", "platform": "youtube", "post_url": "https://www.youtube.com/shorts/XaTPfiUn7uM", "error_message": null, "published_at": "2026-11-09T00:13:42.000000Z", "video_id": "XaTPfiUn7uM", "title": "Kenapa Kotoran Wombat Berbentuk Kubus? Ternyata Begini #Shorts", "account": "Ternyata Begini 666", "created_at": "2026-11-08T13:54:51.000000Z"}
+{"id": 4850, "status": "published", "platform": "youtube", "post_url": "https://www.youtube.com/shorts/rrEUjpdQB20", "error_message": null, "published_at": "2026-11-02T14:16:10.000000Z", "video_id": "rrEUjpdQB20", "title": "Kunci API AI Bocor, Kredit $600.000 Habis dalam 3 Minggu #Shorts", "account": "Ternyata Begini 666", "created_at": "2026-11-02T14:14:44.000000Z"}
+{"id": 4849, "status": "published", "platform": "youtube", "post_url": "https://www.youtube.com/shorts/NDxQv_gXWXE", "error_message": null, "published_at": "2026-11-02T11:42:42.000000Z", "video_id": "NDxQv_gXWXE", "title": "Kenapa Pocong Melompat? Ternyata Berawal dari Siasat Film #Shorts", "account": "Ternyata Begini 666", "created_at": "2026-11-02T01:23:46.000000Z"}
+{"id": 4848, "status": "published", "platform": "youtube", "post_url": "https://www.youtube.com/shorts/748Wi1hCoCg", "error_message": null, "published_at": "2026-11-02T11:42:28.000000Z", "video_id": "748Wi1hCoCg", "title": "Kenapa Noda Kopi Selalu Jadi Cincin? #Shorts", "account": "Ternyata Begini 666", "created_at": "2026-11-01T23:40:21.000000Z"}

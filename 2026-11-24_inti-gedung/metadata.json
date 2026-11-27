@@ -1,0 +1,30 @@
+{
+  "title": "Tulang Punggung Gedung Ini Bukan Kolom, tapi Lubang Lift",
+  "description": "Gedung pencakar langit tidak hanya ditahan kolom: tabung beton di tengahnya, yang disebut dinding inti (core wall), menahan dorongan angin dan gempa. Menurutmu, gedung tertinggi mana yang paling kuat berdiri?\n\nCara kerja inti gedung: tabung beton bertulang dari fondasi sampai atap berisi lift dan tangga; pintu lift membuat lubang, jadi dipasang balok penghubung bertulangan menyilang yang retak lebih dulu saat gempa dan menyerap energi; pelat lantai menyalurkan dorongan angin ke inti; inti yang tidak di tengah membuat lantai terpuntir, jadi dibuat simetris; dan inti dicor lebih dulu dengan cetakan panjat. Animasi disederhanakan: kolom juga ikut menahan gaya samping, dan goyangan serta retakan digambar berlebihan.\n\n#Shorts #TernyataBegini #IntiGedung #CoreWall #TeknikSipil",
+  "tags": [
+    "inti gedung",
+    "core wall",
+    "shear wall",
+    "dinding geser",
+    "coupling beam",
+    "balok penghubung",
+    "teknik sipil",
+    "gedung pencakar langit",
+    "tahan gempa",
+    "konstruksi gedung",
+    "cara kerja",
+    "fakta unik",
+    "ternyata begini"
+  ],
+  "default_language": "id",
+  "localizations": {
+    "en": {
+      "title": "Skyscraper Backbone Isn't Columns, It's the Lift Shaft",
+      "description": "Skyscrapers aren't held up by columns alone: a concrete tube at the center, the core wall, resists wind and earthquake loads. Which tall building do you think is the strongest?\n\nHow a building core works: a reinforced concrete tube runs from foundation to roof, housing lifts and stairs; lift doors cut openings, so coupling beams with crossing reinforcement bridge them and crack first in an earthquake, absorbing energy; floor slabs pass wind loads to the core; an off-center core makes floors twist, so it is placed symmetrically; and the core is cast first with climbing formwork. Simplified animation: columns also resist some lateral load, and sway and cracks are exaggerated."
+    },
+    "ms": {
+      "title": "Tulang Belakang Bangunan Ini Bukan Tiang, tapi Lubang Lif",
+      "description": "Pencakar langit tidak hanya ditahan oleh tiang: tiub konkrit di tengah, iaitu dinding teras (core wall), menahan tolakan angin dan gempa bumi. Bangunan tinggi mana yang anda rasa paling kukuh?\n\nCara teras bangunan berfungsi: tiub konkrit bertetulang dari asas hingga bumbung mengandungi lif dan tangga; pintu lif membuat lubang, jadi dipasang rasuk penghubung bertetulang bersilang yang retak dahulu semasa gempa bumi dan menyerap tenaga; papak lantai menyalurkan tolakan angin ke teras; teras yang tidak di tengah menyebabkan lantai terpiuh, jadi ia diletakkan secara simetri; dan teras dituang dahulu dengan acuan panjat. Animasi dipermudah."
+    }
+  }
+}

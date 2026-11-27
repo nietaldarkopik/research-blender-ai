@@ -1,0 +1,12 @@
+Akun: Ternyata Begini | post dibuat: [4892]
+[
+ {
+  "id": 4892,
+  "status": "published",
+  "platform": "youtube",
+  "post_url": "https://www.youtube.com/shorts/kxCEHc2SKVg",
+  "error_message": null,
+  "published_at": "2026-11-19T06:00:06.000000Z",
+  "video_id": "kxCEHc2SKVg"
+ }
+]
